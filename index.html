@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mom's Kitchen</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js" defer></script>
+  <link rel="stylesheet" href="./src/style.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Dancing+Script:wght@700&family=Nunito:wght@400;600;700;800&display=swap"
+    rel="stylesheet" />
+    <link rel="shortcut icon" href="./src/assets/moms.png" type="image/png">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Slab:wght@100..900&display=swap"
+    rel="stylesheet">
+  <style>
+
+  </style>
+</head>
+
+<body class="overflow-x-hidden bg-offwhite text-dark">
+
+  <!-- ── NAVBAR ── -->
+  <nav class="sticky top-0 z-50 flex items-center justify-between px-6 py-4 bg-dark md:px-16">
+    <!-- Logo -->
+
+     <div class="flex items-center gap-3 ">
+          <div class="flex items-center justify-center rounded-full w-9 h-9 bg-brand">
+           <img src="./src/assets/moms.png" class="w-6 h-6">
+          </div>
+          <div>
+            <div class="text-xl font-bold leading-none tracking-wider text-white font-montserrat">MOM'S <span class="text-brand">KITCHEN</span></div>
+            <div class="text-brand text-[8px] font-body tracking-widest">Fast. Tasty. Fresh.</div>
+          </div>
+        </div>
+     </div>
+    <!-- CTA -->
+    <a href="https://wa.me/265997496637" target="_blank"
+      class="flex items-center gap-2 bg-brand text-dark font-body font-800 text-sm px-5 py-2.5 rounded-md hover:brightness-110 transition whatsapp-btn">
+      ORDER NOW
+      <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+        <path
+          d="M12 0C5.373 0 0 5.373 0 12c0 2.126.558 4.123 1.534 5.854L.057 23.486a.5.5 0 00.615.64l5.756-1.507A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.944 0-3.77-.502-5.36-1.382l-.385-.22-3.993 1.047 1.012-3.878-.247-.397A9.956 9.956 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z" />
+      </svg>
+    </a>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="bg-dark  relative overflow-hidden min-h-[90vh] flex items-center px-6 md:px-16 pb-16 pt-12">
+    <!-- Background texture -->
+    <div class="absolute inset-0 " style="background-image: url('./src/assets/hero1.png'); background-size: cover;">
+    </div>
+
+    <div class="relative z-10 flex flex-col items-center w-full gap-8 mx-auto md:flex-row max-w-7xl">
+      <!-- Text -->
+      <div class="flex-1 text-white">
+        <p class="mb-2 text-sm tracking-widest uppercase text-brand font-body font-700 fade-in delay-1">— MOM'S KITCHEN
+        </p>
+        <h1 class="leading-none text-white font-bebas">
+          <span class="block text-6xl md:text-8xl fade-in delay-1">FAST. TASTY.</span>
+          <span class="block text-6xl md:text-8xl text-brand fade-in delay-2">MADE FRESH</span>
+          <span class="block mt-1 text-5xl text-white font-script md:text-6xl fade-in delay-3">For You!</span>
+        </h1>
+        <p class="max-w-sm mt-4 text-base leading-relaxed text-white font-body fade-in delay-4">
+          Delicious and filling meals made fresh to order. Perfect for any time of the day.
+        </p>
+        <div class="flex flex-wrap gap-4 mt-8 fade-in delay-4">
+          <a href="https://wa.me/265997496637" target="_blank"
+            class="flex items-center gap-2 px-6 py-3 text-sm transition rounded-md bg-brand text-dark font-body font-800 hover:brightness-110">
+            ORDER NOW
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+              <path
+                d="M12 0C5.373 0 0 5.373 0 12c0 2.126.558 4.123 1.534 5.854L.057 23.486a.5.5 0 00.615.64l5.756-1.507A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.944 0-3.77-.502-5.36-1.382l-.385-.22-3.993 1.047 1.012-3.878-.247-.397A9.956 9.956 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z" />
+            </svg>
+          </a>
+          <a href="#menu"
+            class="flex items-center gap-2 px-6 py-3 text-sm text-white transition border rounded-md border-white/30 font-body font-700 hover:border-brand hover:text-brand">
+            SEE MENU
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M19 9l-7 7-7-7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <!-- Hero food image (using gradient placeholder styled box) -->
+
+    </div>
+  </section>
+
+  <!-- spacer for brush -->
+  <div class="h-8 bg-offwhite"></div>
+
+  <!-- ── MENU ── -->
+  <section id="menu" class="px-6 py-20 bg-offwhite md:px-16">
+    <div class="mb-12 text-center">
+      <p
+        class="flex items-center justify-center gap-3 mb-2 text-sm tracking-widest uppercase text-brand font-body font-700">
+        <span class="block w-8 h-px bg-brand"></span>
+        OUR MENU
+        <span class="block w-8 h-px bg-brand"></span>
+      </p>
+      <h2 class="text-5xl tracking-wide font-bebas md:text-6xl text-dark">Simple. Tasty. Satisfying.</h2>
+      <p class="max-w-md mx-auto mt-2 text-sm text-gray-500 font-body">Choose your favorite and enjoy a meal made fresh
+        with quality ingredients.</p>
+    </div>
+
+    <div class="grid max-w-6xl grid-cols-1 gap-6 mx-auto sm:grid-cols-2 lg:grid-cols-4">
+
+      <!-- Card 1 -->
+      <div
+        class="overflow-hidden transition-shadow duration-300 bg-white shadow-md menu-card rounded-3xl hover:shadow-xl group">
+        <div class="relative overflow-hidden h-52">
+          <img src="./src/assets/wrap.jpg" alt="Chicken Wrap"
+            class="object-cover w-full h-full transition-transform duration-500" />
+          <div
+            class="absolute flex flex-col items-center justify-center text-center rounded-full shadow-lg price-badge bottom-3 right-3 bg-brand text-dark font-bebas w-14 h-14">
+            <span class="text-[9px] font-body font-700 leading-none">MK</span>
+            <span class="text-lg leading-none">4,500</span>
+          </div>
+        </div>
+        <div class="p-4">
+          <h3 class="text-xl tracking-wide font-bebas text-dark">Chicken Wrap / Chapati</h3>
+          <p class="mt-1 text-xs leading-relaxed text-gray-500 font-body">Juicy chicken, fresh veggies and sauce wrapped
+            in a soft chapati.</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div
+        class="overflow-hidden transition-shadow duration-300 bg-white shadow-md menu-card rounded-3xl hover:shadow-xl group">
+        <div class="relative overflow-hidden h-52">
+          <img src="./src/assets/sausage.jpg" alt="Sausages"
+            class="object-cover w-full h-full transition-transform duration-500" />
+          <div
+            class="absolute flex flex-col items-center justify-center text-center rounded-full shadow-lg price-badge bottom-3 right-3 bg-brand text-dark font-bebas w-14 h-14">
+            <span class="text-[9px] font-body font-700 leading-none">MK</span>
+            <span class="text-lg leading-none">3,000</span>
+          </div>
+        </div>
+        <div class="p-4">
+          <h3 class="text-xl tracking-wide font-bebas text-dark">Sausages</h3>
+          <p class="mt-1 text-xs leading-relaxed text-gray-500 font-body">Juicy, well-seasoned sausages grilled to
+            perfection.</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div
+        class="overflow-hidden transition-shadow duration-300 bg-white shadow-md menu-card rounded-3xl hover:shadow-xl group">
+        <div class="relative overflow-hidden h-52">
+          <img src="./src/assets/samoosa.jpg" alt="Samoosas"
+            class="object-cover w-full h-full transition-transform duration-500" />
+          <div
+            class="absolute flex flex-col items-center justify-center text-center rounded-full shadow-lg price-badge bottom-3 right-3 bg-brand text-dark font-bebas w-14 h-14">
+            <span class="text-[9px] font-body font-700 leading-none">MK</span>
+            <span class="text-lg leading-none">1,500</span>
+          </div>
+        </div>
+        <div class="p-4">
+          <h3 class="text-xl tracking-wide font-bebas text-dark">Samoosas</h3>
+          <p class="mt-1 text-xs leading-relaxed text-gray-500 font-body">Crispy on the outside, flavorful on the
+            inside.</p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div
+        class="overflow-hidden transition-shadow duration-300 bg-white shadow-md menu-card rounded-3xl hover:shadow-xl group">
+        <div class="relative overflow-hidden h-52">
+          <img src="./src/assets/meatpie.jpg" alt="Meat Pies"
+            class="object-cover w-full h-full transition-transform duration-500" />
+          <div
+            class="absolute flex flex-col items-center justify-center text-center rounded-full shadow-lg price-badge bottom-3 right-3 bg-brand text-dark font-bebas w-14 h-14">
+            <span class="text-[9px] font-body font-700 leading-none">MK</span>
+            <span class="text-lg leading-none">2,500</span>
+          </div>
+        </div>
+        <div class="p-4">
+          <h3 class="text-xl tracking-wide font-bebas text-dark">Meat Pies</h3>
+          <p class="mt-1 text-xs leading-relaxed text-gray-500 font-body">Golden, flaky and packed with seasoned minced
+            meat.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── WHY CHOOSE US ── -->
+  <section class="relative px-6 py-24 mt-8 bg-dark md:px-16">
+    <div class="relative z-10 max-w-5xl mx-auto text-center">
+      <p
+        class="flex items-center justify-center gap-3 mb-3 text-sm tracking-widest uppercase text-brand font-body font-700">
+        <span class="block w-8 h-px bg-brand"></span>
+        WHY CHOOSE US
+        <span class="block w-8 h-px bg-brand"></span>
+      </p>
+      <h2 class="text-5xl tracking-wide text-white font-bebas md:text-6xl mb-14">Good Food. Great Vibes.</h2>
+
+      <div class="grid grid-cols-2 gap-8 md:grid-cols-4">
+        <!-- Feature 1 -->
+        <div class="flex flex-col items-center gap-3 text-center group">
+          <div
+            class="flex items-center justify-center w-16 h-16 transition-colors duration-300 border-2 rounded-full border-brand group-hover:bg-brand">
+
+            <svg xmlns="http://www.w3.org/2000/svg" class="transition-colors w-7 h-7 text-brand group-hover:text-dark"
+              fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M20.89 2.3C20.46 2.22 10.42.55 5.07 5.9c-.71.71-1.33 1.54-1.85 2.47C1.23 11.94 1.71 16.06 4.4 19c1.78-4.44 5.26-8.02 9.6-10-3.86 2.73-6.71 7.2-7.21 11.89 1.32.73 2.78 1.11 4.26 1.11s3.11-.4 4.58-1.22c.93-.52 1.76-1.14 2.47-1.85 5.35-5.35 3.67-15.39 3.6-15.82a.99.99 0 0 0-.81-.81">
+              </path>
+            </svg>
+          </div>
+          <h4 class="text-lg tracking-wide font-bebas text-brand">Fresh Ingredients</h4>
+          <p class="text-xs leading-relaxed text-white font-body">We use quality ingredients in everything we make.</p>
+        </div>
+        <!-- Feature 2 -->
+        <div class="flex flex-col items-center gap-3 text-center group">
+          <div
+            class="flex items-center justify-center w-16 h-16 transition-colors duration-300 border-2 rounded-full border-brand group-hover:bg-brand">
+            <svg class="transition-colors w-7 h-7 text-brand group-hover:text-dark" fill="none" stroke="currentColor"
+              stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="12,6 12,12 16,14" />
+            </svg>
+          </div>
+          <h4 class="text-lg tracking-wide font-bebas text-brand">Made to Order</h4>
+          <p class="text-xs leading-relaxed text-white font-body">Every order is prepared fresh just for you.</p>
+        </div>
+        <!-- Feature 3 -->
+        <div class="flex flex-col items-center gap-3 text-center group">
+          <div
+            class="flex items-center justify-center w-16 h-16 transition-colors duration-300 border-2 rounded-full border-brand group-hover:bg-brand">
+            <svg xmlns="http://www.w3.org/2000/svg" class="transition-colors w-7 h-7 text-brand group-hover:text-dark"
+              fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M17.55 6.17c-.35-.23-.8-.22-1.14.02-.34.25-.49.68-.37 1.08.27.95.75 3.7-.23 4.99-.38.5-.97.74-1.81.74-.6 0-1.4-.16-1.8-.91-.47-.88-.23-2.24.64-3.54 1.03-1.54 1.13-3.2.29-4.68a5.5 5.5 0 0 0-1.56-1.71.97.97 0 0 0-.81-.13c-.28.07-.51.26-.64.52-.58 1.17-1.86 2.22-3.09 3.23-.63.52-1.22 1-1.73 1.51C3.03 9.56 3.01 12.86 3.01 13c0 4.96 4.04 9 9 9s9-4.04 9-9c0-.19-.04-4.56-3.45-6.83Z">
+              </path>
+            </svg>
+          </div>
+          <h4 class="text-lg tracking-wide font-bebas text-brand">Great Taste</h4>
+          <p class="text-xs leading-relaxed text-white font-body">Bold flavors that keep you coming back.</p>
+        </div>
+        <!-- Feature 4 -->
+        <div class="flex flex-col items-center gap-3 text-center group">
+          <div
+            class="flex items-center justify-center w-16 h-16 transition-colors duration-300 border-2 rounded-full border-brand group-hover:bg-brand">
+           
+            <svg xmlns="http://www.w3.org/2000/svg" class="transition-colors w-7 h-7 text-brand group-hover:text-dark"
+              fill="currentColor" viewBox="0 0 24 24">
+              
+            <path d="M11.29 20.69c.2.2.45.29.71.29s.51-.1.71-.29l7.5-7.5c2.35-2.35 2.35-6.05 0-8.41-2.29-2.29-5.84-2.35-8.21-.2-2.36-2.15-5.91-2.09-8.21.2-2.35 2.36-2.35 6.06 0 8.41z"></path>
+
+            </svg>
+          </div>
+          <h4 class="text-lg tracking-wide font-bebas text-brand">Made With Care</h4>
+          <p class="text-xs leading-relaxed text-white font-body">Crafted with passion and attention to detail.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ORDER CTA ── -->
+  <section id="order" class="px-6 py-20 bg-offwhite md:px-16">
+    <div class="flex flex-col items-center max-w-6xl gap-12 mx-auto md:flex-row">
+      <!-- Text side -->
+      <div class="flex-1">
+        <p class="mb-1 font-bold tracking-widest uppercase text-md text-brand font-body">HUNGRY?</p>
+        <h2 class="mb-3 text-6xl leading-none font-bebas md:text-7xl text-dark">ORDER NOW!</h2>
+        <p class="mb-6 text-base font-bold text-gray-900 font-body">Quick, easy and reliable. We got you!</p>
+        <a href="https://wa.me/265997496637" target="_blank"
+          class="inline-flex items-center gap-3 bg-brand text-dark font-body font-800 px-7 py-3.5 rounded-md hover:brightness-110 transition text-sm whatsapp-btn">
+          ORDER ON WHATSAPP
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+            <path
+              d="M12 0C5.373 0 0 5.373 0 12c0 2.126.558 4.123 1.534 5.854L.057 23.486a.5.5 0 00.615.64l5.756-1.507A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.944 0-3.77-.502-5.36-1.382l-.385-.22-3.993 1.047 1.012-3.878-.247-.397A9.956 9.956 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z" />
+          </svg>
+        </a>
+        <div class="flex items-center gap-2 mt-5 text-sm font-bold text-gray-800 font-body">
+        <img src="./src/assets/delivery-bike.png" class="w-10 h-10">
+          We deliver to you!
+        </div>
+      </div>
+
+      <!-- Phone + Bag visual -->
+      <div class="relative flex items-end justify-center flex-1 gap-6">
+        <!-- Yellow paint splash -->
+        <div class="absolute bottom-0 left-0 right-0 h-24 rounded-full bg-brand/20 blur-2xl"></div>
+
+       <img src="./src/assets/foodpack.png" class="w-2/2 h-2/2">
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="px-6 pb-6 text-white bg-dark md:px-16 pt-14">
+    <div class="grid max-w-6xl grid-cols-1 gap-10 mx-auto mb-10 md:grid-cols-4">
+      <!-- Brand -->
+      <div>
+        <div class="flex items-center gap-3 mb-3">
+          <div class="flex items-center justify-center rounded-full w-9 h-9 bg-brand">
+           <img src="./src/assets/moms.png" class="w-6 h-6">
+          </div>
+          <div>
+            <div class="text-xl font-bold leading-none tracking-wider text-white font-montserrat">MOM'S <span class="text-brand">KITCHEN</span></div>
+            <div class="text-brand text-[8px] font-body tracking-widest">Fast. Tasty. Fresh.</div>
+          </div>
+        </div>
+        <p class="mb-4 text-xs leading-relaxed text-white font-body">Good food made fresh.<br />Just the way you like
+          it.</p>
+        <!-- Socials -->
+        <div class="flex gap-3">
+          <a href="#"
+            class="flex items-center justify-center w-8 h-8 text-white transition border border-gray-700 rounded-full hover:border-brand hover:text-brand">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+            </svg>
+          </a>
+          <a href="#"
+            class="flex items-center justify-center w-8 h-8 text-white transition border border-gray-700 rounded-full hover:border-brand hover:text-brand">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path fill="#111" d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="#111" stroke-width="2" />
+            </svg>
+          </a>
+          <a href="#"
+            class="flex items-center justify-center w-8 h-8 text-white transition border border-gray-700 rounded-full hover:border-brand hover:text-brand">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.15 8.15 0 004.77 1.52V6.76a4.85 4.85 0 01-1-.07z" />
+            </svg>
+          </a>
+          <a href="https://wa.me/2659997496637" target="_blank"
+            class="flex items-center justify-center w-8 h-8 text-white transition border border-gray-700 rounded-full hover:border-brand hover:text-brand">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+              <path
+                d="M12 0C5.373 0 0 5.373 0 12c0 2.126.558 4.123 1.534 5.854L.057 23.486a.5.5 0 00.615.64l5.756-1.507A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.944 0-3.77-.502-5.36-1.382l-.385-.22-3.993 1.047 1.012-3.878-.247-.397A9.956 9.956 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h5 class="mb-4 text-lg tracking-widest font-bebas text-brand">CONTACT US</h5>
+        <ul class="space-y-3 text-sm text-white font-body">
+          <li class="flex items-center gap-2">
+            <svg class="flex-shrink-0 w-4 h-4 text-brand" fill="none" stroke="currentColor" stroke-width="2"
+              viewBox="0 0 24 24">
+              <path
+                d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.06 1.18a2 2 0 011.99-2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 6.5a16 16 0 006.59 6.59l.79-.79a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+            </svg>
+            +265 999 123 456
+          </li>
+          <li class="flex items-center gap-2">
+            <svg class="flex-shrink-0 w-4 h-4 text-brand" fill="none" stroke="currentColor" stroke-width="2"
+              viewBox="0 0 24 24">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            Lilongwe, Malawi
+          </li>
+          <li class="flex items-center gap-2">
+            <svg class="flex-shrink-0 w-4 h-4 text-brand" fill="none" stroke="currentColor" stroke-width="2"
+              viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="12,6 12,12 16,14" />
+            </svg>
+            Open Daily 10:00 AM – 9:00 PM
+          </li>
+        </ul>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h5 class="mb-4 text-lg tracking-widest font-bebas text-brand">QUICK LINKS</h5>
+        <ul class="space-y-2 text-sm text-white font-body">
+          <li><a href="#menu" class="transition hover:text-brand">Menu</a></li>
+          <li><a href="#order" class="transition hover:text-brand">Order Now</a></li>
+          <li><a href="#" class="transition hover:text-brand">How It Works</a></li>
+          <li><a href="#" class="transition hover:text-brand">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Payment Methods -->
+      <div>
+        <h5 class="mb-4 text-lg tracking-widest font-bebas text-brand">PAYMENT METHODS</h5>
+        <ul class="space-y-3 text-sm text-white font-body">
+          <li class="flex items-center gap-2">
+            <div class="flex items-center justify-center w-8 h-8 rounded-full bg-brand/20">
+              <svg class="w-4 h-4 text-brand" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <rect x="1" y="4" width="22" height="16" rx="2" ry="2" />
+                <line x1="1" y1="10" x2="23" y2="10" />
+              </svg>
+            </div>
+            Cash on Delivery
+          </li>
+          <li class="flex items-center gap-2">
+            <div class="flex items-center justify-center w-8 h-8 rounded-full bg-brand/20">
+              <svg class="w-4 h-4 text-brand" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+                <line x1="12" y1="18" x2="12.01" y2="18" />
+              </svg>
+            </div>
+            Mobile Money
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="pt-5 text-xs text-center text-gray-600 border-t border-gray-800 font-body">
+      © 2026 Developed by <a href="#" class="transition hover:text-brand">KREE8IVE</a>. All Rights Reserved.
+    </div>
+  </footer>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+
+</html>
